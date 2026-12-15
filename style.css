@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 100vw;
+    height: 6em;
+    background-color: #fff993;
+    display: flex;
+    justify-content: space-around;
+}
+
+img {
+    width: 2em;
+    height: 4em;
+    margin-top: 1em;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    margin-top: 1em;
+    font-size: 2em;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #c9be28;
+}
+
+.vlak {
+    width: 75em;
+    height: 190em;
+    background-color: #a89b73;
+    margin: 5em 5em 0;
+    position: relative;
+    z-index: 1;
+}
+
+.actieve_tekst {
+    width: 60em;
+    height: 40em;
+    background-color: #d9d8d0;
+    z-index: 2;
+    top: 15em;
+    position: absolute;
+    left: 7.5em;
+}
+
+.button {
+    border: 2px solid grey;
+    box-sizing: border-box;
+    background-color: #151704;
+    padding: 2em;
+    z-index: 3;
+    position: absolute;
+    left: 20em;
+    top: 30em;
+    border-radius: 2em;
+}
+
+.button:hover {
+    background: white;
+    color: black;
+    outline: 6px solid grey;
+}
+
+a:hover {
+    color: black;
+}
+
+.button .actief {
+    color: white;
+    text-decoration: none;
+}
+
+.button:hover .actief {
+    color: black !important;
+}
+
+.actief {
+    font-weight: normal;
+    color: white;
+    font-size: 3em;
+}
+
+.informatieve_tekst {
+    width: 60em;
+    height: 40em;
+    background-color: #d9d8d0;
+    z-index: 2;
+    top: 75em;
+    position: absolute;
+    left: 7.5em;
+}
+
+.bronnenlijst {
+    width: 60em;
+    height: 40em;
+    background-color: #d9d8d0;
+    z-index: 2;
+    top: 135em;
+    position: absolute;
+    left: 7.5em;
+}
+
+.poten {
+    display: flex;
+    margin: 0 5em;
+    justify-content: space-between;
+    width: 75em;
+}
+
+.poot1,
+.poot2 {
+    width: 12em;
+    height: 10em;
+    background-color: #a89b73;
+}
+
+.tekst {
+    border: 2px solid black;
+    align-items: center;
+    margin-left: 2em;
+    margin-right: 6em;
+    padding: 3em;
+    background-color: rgb(198, 195, 195);
+    z-index: 4;
+    position: absolute;
+    top: 15em;
+    font-size: 1.5em;
+}
+
+p {
+    margin-bottom: 2em;
+}
